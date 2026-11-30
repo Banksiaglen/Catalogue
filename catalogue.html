@@ -1835,7 +1835,7 @@
   // ---------------------------------------------------------------------
   // Print-ready PDF export (password protected)
   // ---------------------------------------------------------------------
-  const PDF_DOWNLOAD_PASSWORD = "2170";           // 21 x 28.5cm (same trim as 9033), no bleed, no crop marks, includes "Downloaded" stamp
+  const PDF_DOWNLOAD_PASSWORD = "2170";           // 210 x 285mm (same trim as 9033), no bleed, no crop marks, includes "Downloaded" stamp, searchable text, smaller file
   const PDF_DOWNLOAD_PASSWORD_NO_STAMP = "9033";  // 21 x 28.5cm + 3mm bleed on all sides, no "Downloaded" stamp
 
   function openPdfPasswordModal() {
@@ -1851,7 +1851,15 @@
     const val = document.getElementById('pdf-password-input').value;
     if (val === PDF_DOWNLOAD_PASSWORD) {
       closePdfPasswordModal();
-      generatePrintPdf({ includeDownloadStamp: true, bleedMm: 0, trimWMm: 210, trimHMm: 285, includeCropMarks: false });
+      generatePrintPdf({
+        includeDownloadStamp: true, bleedMm: 0, trimWMm: 210, trimHMm: 285, includeCropMarks: false,
+        // Product codes and headings are real (searchable) text rather than part of the page picture.
+        vectorText: true,
+        // Smaller photo settings keep this export well under the 9033 print file: roughly 55-60MB
+        // for the full catalogue instead of ~125MB. Raise captureScale/qualityStart if photos ever
+        // look soft; lower maxFileMb to force a smaller file.
+        captureScale: 2, qualityStart: 0.80, qualityFloor: 0.65, maxFileMb: 65
+      });
     } else if (val === PDF_DOWNLOAD_PASSWORD_NO_STAMP) {
       closePdfPasswordModal();
       generatePrintPdf({ includeDownloadStamp: false, bleedMm: 3, trimWMm: 210, trimHMm: 285, includeCropMarks: true, vectorText: true });
@@ -1920,7 +1928,8 @@
 
     const rect = el.getBoundingClientRect();
     const cs = getComputedStyle(el);
-    const fontSizePt = parseFloat(cs.fontSize) * geometry.scaleY;
+    const fontSizePx = parseFloat(cs.fontSize);
+    const fontSizePt = fontSizePx * (geometry.fontScale || geometry.scaleY);
     const isCode = el.classList.contains('sheet-code');
     const isCategory = el.classList.contains('h-cat-inline');
 
@@ -1944,8 +1953,16 @@
 
     const maxWidthPt = rect.width * geometry.scaleX;
     const lines = pdf.splitTextToSize(text, maxWidthPt || 1000);
-    const lineHeightPt = fontSizePt * 1.2;
-    let y = geometry.toPdfY(rect.top) + fontSizePt * 0.85; // approximate baseline of the first line
+    // The browser centres the glyphs inside the element's line box. For
+    // Helvetica/Arial-style fonts the ascent is ~0.905em and the descent
+    // ~0.212em, so the first baseline sits at:
+    //   top + (lineBox - (ascent + descent)) / 2 + ascent
+    // Using the element's real rendered height keeps the text exactly where
+    // it was on screen instead of guessing a fixed fraction of the font size.
+    const lineBoxPx = rect.height / Math.max(1, lines.length);
+    const baselinePx = (lineBoxPx - fontSizePx * 1.117) / 2 + fontSizePx * 0.905;
+    const lineHeightPt = lineBoxPx * geometry.scaleY;
+    let y = geometry.toPdfY(rect.top + baselinePx);
 
     for (const line of lines) {
       if (isCode) {
@@ -2004,7 +2021,13 @@
   }
 
   async function generatePrintPdf(options) {
-    const { includeDownloadStamp = true, bleedMm = 0, trimWMm = 285, trimHMm = 210, includeCropMarks = false, vectorText = false } = options || {};
+    const {
+      includeDownloadStamp = true, bleedMm = 0, trimWMm = 285, trimHMm = 210,
+      includeCropMarks = false, vectorText = false,
+      // Per-export tuning. Defaults match the original (high quality) export;
+      // the 2170 export passes smaller values to keep its file size down.
+      captureScale = 2.5, qualityStart = 0.90, qualityFloor = 0.75, maxFileMb = 350
+    } = options || {};
     if (typeof window.jspdf === 'undefined' || typeof html2canvas === 'undefined') {
       alert('PDF export libraries failed to load — check your internet connection and try again.');
       return;
@@ -2057,18 +2080,18 @@
       // rounds ago. If print output still looks acceptable at this setting,
       // great; if it looks visibly soft, this is the first thing to raise
       // back up — just know that reverses most of today's speed gain.
-      const CAPTURE_SCALE = 2.5;
+      const CAPTURE_SCALE = captureScale;
       // Raised well above the old 100MB cap — quality is no longer squeezed
       // down just to fit a byte budget. Still present as a sane upper bound
       // so a huge catalogue doesn't produce something unusable.
-      const MAX_FILE_BYTES = 350 * 1024 * 1024;
+      const MAX_FILE_BYTES = maxFileMb * 1024 * 1024;
       const SIZE_HEADROOM = 0.90; // target 90% of the cap so PDF structure overhead doesn't push it over
       // Pulled back slightly from last round (0.97/0.85) — JPEG encoding
       // time grows a bit with quality too, so this trims a little more time
       // off every page. 0.90 still looks clean; it's well above the range
       // where compression blockiness becomes visible.
-      const QUALITY_START = 0.90;
-      const QUALITY_FLOOR = 0.75;
+      const QUALITY_START = qualityStart;
+      const QUALITY_FLOOR = qualityFloor;
       const QUALITY_STEP = 0.03;
 
       const pdf = new jsPDF({ unit: 'pt', format: [PAGE_W, PAGE_H], orientation: ORIENTATION });
@@ -2112,8 +2135,16 @@
 
       // --- Main pass ----------------------------------------------------
       const downloadedStamp = `Downloaded ${new Date().toLocaleDateString('en-AU', { day: 'numeric', month: 'long', year: 'numeric' })}`;
-      const scaleX = TRIM_W / SHEET_W;
-      const scaleY = TRIM_H / SHEET_H;
+      // The page image is placed over the whole bleed box (trim + bleed on
+      // every side), starting at (OFFSET - BLEED). Vector text MUST use this
+      // exact same box and scale, otherwise it drifts against the image —
+      // that drift is what made item codes land on top of the photos.
+      const IMG_X0 = OFFSET - BLEED;
+      const IMG_Y0 = OFFSET - BLEED;
+      const IMG_W = TRIM_W + BLEED * 2;
+      const IMG_H = TRIM_H + BLEED * 2;
+      const scaleX = IMG_W / SHEET_W;
+      const scaleY = IMG_H / SHEET_H;
 
       for (let i = 0; i < globalPages.length; i++) {
         progressText.textContent = `Rendering page ${i + 1} of ${globalPages.length}…`;
@@ -2154,7 +2185,7 @@
         // edge, which is how bleed artwork is meant to work — there's a
         // 3mm safety margin for the trim cut on every side, plus room
         // further out for the crop marks themselves.
-        pdf.addImage(imgBytes, 'JPEG', OFFSET - BLEED, OFFSET - BLEED, TRIM_W + BLEED * 2, TRIM_H + BLEED * 2);
+        pdf.addImage(imgBytes, 'JPEG', IMG_X0, IMG_Y0, IMG_W, IMG_H);
 
         // For vector-text pages, the text was hidden from the raster above
         // (leaving blank gaps) — draw it back in now as real vector text,
@@ -2167,8 +2198,9 @@
           const sheetRect = sheet.getBoundingClientRect();
           const geometry = {
             scaleX, scaleY,
-            toPdfX: (clientX) => OFFSET + (clientX - sheetRect.left) * scaleX,
-            toPdfY: (clientY) => OFFSET + (clientY - sheetRect.top) * scaleY,
+            fontScale: Math.min(scaleX, scaleY), // never let text grow wider than its slot
+            toPdfX: (clientX) => IMG_X0 + (clientX - sheetRect.left) * scaleX,
+            toPdfY: (clientY) => IMG_Y0 + (clientY - sheetRect.top) * scaleY,
           };
           for (const el of textEls) {
             drawVectorTextForElement(pdf, el, geometry);
