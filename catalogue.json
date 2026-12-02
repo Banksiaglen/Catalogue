@@ -2016,6 +2016,14 @@
     "local_image": "images/GW81C-BR.jpg"
   },
   {
+    "item_number": "GW89-BR1",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/GW89-BR1.jpg",
+    "category": "Bags",
+    "subcategory": "Premium canvas cotton Bags",
+    "city": "Brisbane",
+    "local_image": "images/GW89-BR1.jpg"
+  },
+  {
     "item_number": "GW81C-CN",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/GW81C-CN.jpg",
     "category": "Bags",
@@ -2400,12 +2408,28 @@
     "local_image": "images/GW89-KK5.jpg"
   },
   {
+    "item_number": "GW89-KK7",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/GW89-KK7.jpg",
+    "category": "Bags",
+    "subcategory": "Premium canvas cotton Bags",
+    "city": "National",
+    "local_image": "images/GW89-KK7.jpg"
+  },
+  {
     "item_number": "GW89-KO",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/GW89-KO.jpg",
     "category": "Bags",
     "subcategory": "Premium canvas cotton Bags",
     "city": "National",
     "local_image": "images/GW89-KO.jpg"
+  },
+  {
+    "item_number": "GW89-MP1",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/GW89-MP1.jpg",
+    "category": "Bags",
+    "subcategory": "Premium canvas cotton Bags",
+    "city": "National",
+    "local_image": "images/GW89-MP1.jpg"
   },
   {
     "item_number": "GW89-OMP",
@@ -2424,12 +2448,44 @@
     "local_image": "images/GW89-SY1.jpg"
   },
   {
+    "item_number": "GW91-KA1",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/GW91-KA1.jpg",
+    "category": "Bags",
+    "subcategory": "Premium canvas cotton Bags",
+    "city": "National",
+    "local_image": "images/GW91-KA1.jpg"
+  },
+  {
+    "item_number": "GW91-KO1",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/GW91-KO1.jpg",
+    "category": "Bags",
+    "subcategory": "Premium canvas cotton Bags",
+    "city": "National",
+    "local_image": "images/GW91-KO1.jpg"
+  },
+  {
+    "item_number": "GW91-ME1",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/GW91-ME1.jpg",
+    "category": "Bags",
+    "subcategory": "Premium canvas cotton Bags",
+    "city": "National",
+    "local_image": "images/GW91-ME1.jpg"
+  },
+  {
     "item_number": "GW91-SY",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/GW91-SY.jpg",
     "category": "Bags",
     "subcategory": "Premium canvas cotton Bags",
     "city": "National",
     "local_image": "images/GW91-SY.jpg"
+  },
+  {
+    "item_number": "GW91-SY2",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/GW91-SY2.jpg",
+    "category": "Bags",
+    "subcategory": "Premium canvas cotton Bags",
+    "city": "National",
+    "local_image": "images/GW91-SY2.jpg"
   },
   {
     "item_number": "HN-GW20-7",
@@ -2542,6 +2598,14 @@
     "subcategory": "Premium canvas cotton Bags",
     "city": "National",
     "local_image": "images/HN-GW57-AU_WH_.jpg"
+  },
+  {
+    "item_number": "GW89-PH1",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/GW89-PH1.jpg",
+    "category": "Bags",
+    "subcategory": "Premium canvas cotton Bags",
+    "city": "Perth",
+    "local_image": "images/GW89-PH1.jpg"
   },
   {
     "item_number": "GW120L-SY1",
@@ -6152,14 +6216,6 @@
     "local_image": "images/CT14-MP.jpg"
   },
   {
-    "item_number": "CT15-2SY",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/CT15-2SY.jpg",
-    "category": "Drink Accessories, Coffee Mugs and Shot Glasses",
-    "subcategory": "Coasters and Placements",
-    "city": "National",
-    "local_image": "images/CT15-2SY.jpg"
-  },
-  {
     "item_number": "CT16-AN",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/CT16-AN.jpg",
     "category": "Drink Accessories, Coffee Mugs and Shot Glasses",
@@ -6238,6 +6294,14 @@
     "subcategory": "Coasters and Placements",
     "city": "National",
     "local_image": "images/M-BD-AN.jpg"
+  },
+  {
+    "item_number": "M-BD-AN2",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/M-BD-AN2.jpg",
+    "category": "Drink Accessories, Coffee Mugs and Shot Glasses",
+    "subcategory": "Coasters and Placements",
+    "city": "National",
+    "local_image": "images/M-BD-AN2.jpg"
   },
   {
     "item_number": "M-BD-AU2",
@@ -11256,6 +11320,14 @@
     "local_image": "images/MGT139-AU1.jpg"
   },
   {
+    "item_number": "MGT261-AU",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/MGT261-AU.jpg",
+    "category": "Fridge Magnets",
+    "subcategory": "MDF Magnets & Keyrings",
+    "city": "National",
+    "local_image": "images/MGT261-AU.jpg"
+  },
+  {
     "item_number": "MGT112-SY",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/MGT112-SY.jpg",
     "category": "Fridge Magnets",
@@ -11454,14 +11526,6 @@
     "subcategory": "Metal Magnets",
     "city": "Melbourne",
     "local_image": "images/MGT86-ME2.jpg"
-  },
-  {
-    "item_number": "YL-BT7-ME1",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/YL-BT7-ME1.jpg",
-    "category": "Fridge Magnets",
-    "subcategory": "Metal Magnets",
-    "city": "Melbourne",
-    "local_image": "images/YL-BT7-ME1.jpg"
   },
   {
     "item_number": "YL-BT7-ME2",
@@ -20216,14 +20280,6 @@
     "local_image": "images/SF-ZC-MP3.jpg"
   },
   {
-    "item_number": "SF-ZC-PL",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/SF-ZC-PL.jpg",
-    "category": "Souvenir Keyrings and Keyring Sets",
-    "subcategory": "Others",
-    "city": "National",
-    "local_image": "images/SF-ZC-PL.jpg"
-  },
-  {
     "item_number": "SF-ZC-TH",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/SF-ZC-TH.jpg",
     "category": "Souvenir Keyrings and Keyring Sets",
@@ -21054,14 +21110,6 @@
     "subcategory": "Others",
     "city": "National",
     "local_image": "images/581327PH.jpg"
-  },
-  {
-    "item_number": "70503BT",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/70503BT.jpg",
-    "category": "Sports and Accessories",
-    "subcategory": "Others",
-    "city": "National",
-    "local_image": "images/70503BT.jpg"
   },
   {
     "item_number": "711349BT",
