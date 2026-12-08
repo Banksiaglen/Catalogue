@@ -3376,20 +3376,20 @@
     "local_image": "images/HN-GW5-SY2.jpg"
   },
   {
-    "item_number": "C12-KA(BLK)",
+    "item_number": "C12-AU3",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/C12-KA(BLK).jpg",
     "category": "Caps and Hats",
     "subcategory": "Bucket Hats and Cork Hats",
     "city": "National",
-    "local_image": "images/C12-KA_BLK_.jpg"
+    "local_image": "images/C12-AU3.jpg"
   },
   {
-    "item_number": "C12-KA(GREY)",
+    "item_number": "C12-KA(BLK)",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/C12-KA(GREY).jpg",
     "category": "Caps and Hats",
     "subcategory": "Bucket Hats and Cork Hats",
     "city": "National",
-    "local_image": "images/C12-KA_GREY_.jpg"
+    "local_image": "images/C12-KA_BLK_.jpg"
   },
   {
     "item_number": "C2-62(GC)",
@@ -13054,14 +13054,6 @@
     "subcategory": "Polyresin Magnets",
     "city": "National",
     "local_image": "images/BG1904-AN2.jpg"
-  },
-  {
-    "item_number": "BG1904-AU2",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/BG1904-AU2.jpg",
-    "category": "Fridge Magnets",
-    "subcategory": "Polyresin Magnets",
-    "city": "National",
-    "local_image": "images/BG1904-AU2.jpg"
   },
   {
     "item_number": "BG1904-AU3",
