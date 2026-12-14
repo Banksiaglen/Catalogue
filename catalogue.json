@@ -328,14 +328,6 @@
     "local_image": "images/6MGT93-AB2.jpg"
   },
   {
-    "item_number": "MGT44-BM2",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/MGT44-BM2.jpg",
-    "category": "Aboriginal Art",
-    "subcategory": "Magnets",
-    "city": "National",
-    "local_image": "images/MGT44-BM2.jpg"
-  },
-  {
     "item_number": "HC-C13-KO",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HC-C13-KO.jpg",
     "category": "Aboriginal Art",
@@ -3377,7 +3369,7 @@
   },
   {
     "item_number": "C12-AU3",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/C12-KA(BLK).jpg",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/C12-AU3.jpg",
     "category": "Caps and Hats",
     "subcategory": "Bucket Hats and Cork Hats",
     "city": "National",
@@ -3385,11 +3377,19 @@
   },
   {
     "item_number": "C12-KA(BLK)",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/C12-KA(GREY).jpg",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/C12-KA(BLK).jpg",
     "category": "Caps and Hats",
     "subcategory": "Bucket Hats and Cork Hats",
     "city": "National",
     "local_image": "images/C12-KA_BLK_.jpg"
+  },
+  {
+    "item_number": "C12-KA(GREY)",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/C12-KA(GREY).jpg",
+    "category": "Caps and Hats",
+    "subcategory": "Bucket Hats and Cork Hats",
+    "city": "National",
+    "local_image": "images/C12-KA_GREY_.jpg"
   },
   {
     "item_number": "C2-62(GC)",
@@ -9758,14 +9758,6 @@
     "subcategory": "Foil Magnets",
     "city": "National",
     "local_image": "images/MGT136-SY.jpg"
-  },
-  {
-    "item_number": "MGT44-BM",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/MGT44-BM.jpg",
-    "category": "Fridge Magnets",
-    "subcategory": "Foil Magnets",
-    "city": "National",
-    "local_image": "images/MGT44-BM.jpg"
   },
   {
     "item_number": "MGT44-MP",
@@ -16456,30 +16448,6 @@
     "local_image": "images/YC-2513KO.jpg"
   },
   {
-    "item_number": "YC-2601KA",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/YC-2601KA.jpg",
-    "category": "Soft Toys",
-    "subcategory": "Soft Toy Keyings and Magnets",
-    "city": "National",
-    "local_image": "images/YC-2601KA.jpg"
-  },
-  {
-    "item_number": "YC-2601KO",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/YC-2601KO.jpg",
-    "category": "Soft Toys",
-    "subcategory": "Soft Toy Keyings and Magnets",
-    "city": "National",
-    "local_image": "images/YC-2601KO.jpg"
-  },
-  {
-    "item_number": "YC-2601Q",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/YC-2601Q.jpg",
-    "category": "Soft Toys",
-    "subcategory": "Soft Toy Keyings and Magnets",
-    "city": "National",
-    "local_image": "images/YC-2601Q.jpg"
-  },
-  {
     "item_number": "YC-5655KA1",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/YC-5655KA1.jpg",
     "category": "Soft Toys",
@@ -21288,14 +21256,6 @@
     "local_image": "images/STN27-AN2.jpg"
   },
   {
-    "item_number": "STN27-aN2(D)",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/STN27-aN2(D).jpg",
-    "category": "Sports and Accessories",
-    "subcategory": "Others",
-    "city": "National",
-    "local_image": "images/STN27-aN2_D_.jpg"
-  },
-  {
     "item_number": "STN27-KA",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/STN27-KA.jpg",
     "category": "Sports and Accessories",
@@ -23504,14 +23464,6 @@
     "local_image": "images/AC-C105-03.jpg"
   },
   {
-    "item_number": "AC-C105-04",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/AC-C105-04.jpg",
-    "category": "Wallets and Leather Products",
-    "subcategory": "Coin Purses, Passport Holder and Key Wallets",
-    "city": "National",
-    "local_image": "images/AC-C105-04.jpg"
-  },
-  {
     "item_number": "AC-C105-06",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/AC-C105-06.jpg",
     "category": "Wallets and Leather Products",
@@ -23784,46 +23736,6 @@
     "local_image": "images/AC-MW71-KA.jpg"
   },
   {
-    "item_number": "AC-MW93-01BGE",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/AC-MW93-01BGE.jpg",
-    "category": "Wallets and Leather Products",
-    "subcategory": "Coin Purses, Passport Holder and Key Wallets",
-    "city": "National",
-    "local_image": "images/AC-MW93-01BGE.jpg"
-  },
-  {
-    "item_number": "AC-MW93-01DBLU",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/AC-MW93-01DBLU.jpg",
-    "category": "Wallets and Leather Products",
-    "subcategory": "Coin Purses, Passport Holder and Key Wallets",
-    "city": "National",
-    "local_image": "images/AC-MW93-01DBLU.jpg"
-  },
-  {
-    "item_number": "AC-MW93-01LBLU",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/AC-MW93-01LBLU.jpg",
-    "category": "Wallets and Leather Products",
-    "subcategory": "Coin Purses, Passport Holder and Key Wallets",
-    "city": "National",
-    "local_image": "images/AC-MW93-01LBLU.jpg"
-  },
-  {
-    "item_number": "AC-MW93-01PK",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/AC-MW93-01PK.jpg",
-    "category": "Wallets and Leather Products",
-    "subcategory": "Coin Purses, Passport Holder and Key Wallets",
-    "city": "National",
-    "local_image": "images/AC-MW93-01PK.jpg"
-  },
-  {
-    "item_number": "AC-MW93-01RED",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/AC-MW93-01RED.jpg",
-    "category": "Wallets and Leather Products",
-    "subcategory": "Coin Purses, Passport Holder and Key Wallets",
-    "city": "National",
-    "local_image": "images/AC-MW93-01RED.jpg"
-  },
-  {
     "item_number": "AC-MW94-BLK",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/AC-MW94-BLK.jpg",
     "category": "Wallets and Leather Products",
@@ -23854,14 +23766,6 @@
     "subcategory": "Coin Purses, Passport Holder and Key Wallets",
     "city": "National",
     "local_image": "images/AC-MW95-BRN.jpg"
-  },
-  {
-    "item_number": "LW115-BRN",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/LW115-BRN.jpg",
-    "category": "Wallets and Leather Products",
-    "subcategory": "Coin Purses, Passport Holder and Key Wallets",
-    "city": "National",
-    "local_image": "images/LW115-BRN.jpg"
   },
   {
     "item_number": "MW103-02BLK",
@@ -24128,14 +24032,6 @@
     "local_image": "images/AC-LW43-WH.jpg"
   },
   {
-    "item_number": "AC-LW47-BRN",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/AC-LW47-BRN.jpg",
-    "category": "Wallets and Leather Products",
-    "subcategory": "Lady's Wallets",
-    "city": "National",
-    "local_image": "images/AC-LW47-BRN.jpg"
-  },
-  {
     "item_number": "AC-LW47-LBR",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/AC-LW47-LBR.jpg",
     "category": "Wallets and Leather Products",
@@ -24150,14 +24046,6 @@
     "subcategory": "Lady's Wallets",
     "city": "National",
     "local_image": "images/AC-LW47-PK.jpg"
-  },
-  {
-    "item_number": "AC-LW47-PUR",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/AC-LW47-PUR.jpg",
-    "category": "Wallets and Leather Products",
-    "subcategory": "Lady's Wallets",
-    "city": "National",
-    "local_image": "images/AC-LW47-PUR.jpg"
   },
   {
     "item_number": "AC-LW47-RED",
@@ -25142,30 +25030,6 @@
     "subcategory": "Other Leather Bags",
     "city": "National",
     "local_image": "images/AC-MW49-26PK.jpg"
-  },
-  {
-    "item_number": "AC-MW49-29",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/AC-MW49-29.jpg",
-    "category": "Wallets and Leather Products",
-    "subcategory": "Other Leather Bags",
-    "city": "National",
-    "local_image": "images/AC-MW49-29.jpg"
-  },
-  {
-    "item_number": "AC-MW49-29BLK",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/AC-MW49-29BLK.jpg",
-    "category": "Wallets and Leather Products",
-    "subcategory": "Other Leather Bags",
-    "city": "National",
-    "local_image": "images/AC-MW49-29BLK.jpg"
-  },
-  {
-    "item_number": "AC-MW49-29GREY",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/AC-MW49-29GREY.jpg",
-    "category": "Wallets and Leather Products",
-    "subcategory": "Other Leather Bags",
-    "city": "National",
-    "local_image": "images/AC-MW49-29GREY.jpg"
   },
   {
     "item_number": "AC-MW49-37C",
