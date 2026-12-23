@@ -1145,6 +1145,7 @@
       buildCityFilter();
       buildSidebar();
       rebuildSections();
+      if (codeFromUrl()) syncZoomFromUrl();
     } catch (err) {
       const empty = document.getElementById('empty');
       empty.textContent = 'Could not load catalogue.json — run scrape.py first.';
@@ -1763,16 +1764,60 @@
     document.getElementById('search-suggestions').classList.remove('open');
   }
 
-  function openImageZoom(item) {
+  // Each product's zoom view has its own shareable URL: catalogue.html#item=PRODUCT-CODE
+  function zoomUrlFor(code) {
+    return location.pathname + location.search + '#item=' + encodeURIComponent(code);
+  }
+  function codeFromUrl() {
+    const m = location.hash.match(/^#item=(.+)$/);
+    if (!m) return null;
+    try { return decodeURIComponent(m[1]); } catch (e) { return m[1]; }
+  }
+  function findItemByCode(code) {
+    if (!code) return null;
+    const want = code.trim().toLowerCase();
+    return allItems.find(i => String(i.item_number).toLowerCase() === want) || null;
+  }
+  function showZoomOverlay(item) {
     document.getElementById('image-zoom-img').src = item.local_image || item.image_url;
     document.getElementById('image-zoom-img').alt = item.item_number;
     document.getElementById('image-zoom-code').textContent = item.item_number;
     document.getElementById('image-zoom-overlay').classList.add('open');
+    document.title = item.item_number + ' \u2013 ' + baseTitle;
   }
-  function closeImageZoom() {
+  function hideZoomOverlay() {
     document.getElementById('image-zoom-overlay').classList.remove('open');
     document.getElementById('image-zoom-img').src = '';
+    document.title = baseTitle;
   }
+  const baseTitle = document.title;
+  function openImageZoom(item) {
+    showZoomOverlay(item);
+    try {
+      if (codeFromUrl() !== item.item_number) {
+        history.pushState({ zoom: item.item_number }, '', zoomUrlFor(item.item_number));
+      }
+    } catch (e) { /* e.g. file:// previews — zoom still works without a URL */ }
+  }
+  function closeImageZoom() {
+    const wasOpen = document.getElementById('image-zoom-overlay').classList.contains('open');
+    hideZoomOverlay();
+    if (!wasOpen || !codeFromUrl()) return;
+    try {
+      if (history.state && history.state.zoom) history.back();   // pops the entry we pushed
+      else history.replaceState(null, '', location.pathname + location.search); // opened via shared link
+    } catch (e) {}
+  }
+  // Sync the pop-up with the URL (page load with #item=..., back/forward, or edited hash)
+  function syncZoomFromUrl() {
+    const code = codeFromUrl();
+    if (!code) { hideZoomOverlay(); return; }
+    const item = findItemByCode(code);
+    if (!item) { hideZoomOverlay(); return; }   // unknown code: just show the catalogue
+    jumpToItem(item);
+    showZoomOverlay(item);
+  }
+  window.addEventListener('popstate', () => { if (allItems.length) syncZoomFromUrl(); });
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && document.getElementById('image-zoom-overlay').classList.contains('open')) {
       closeImageZoom();
