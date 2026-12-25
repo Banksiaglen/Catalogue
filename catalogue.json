@@ -2416,6 +2416,14 @@
     "local_image": "images/GW89-MP1.jpg"
   },
   {
+    "item_number": "GW89-MP2",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/GW89-MP2.jpg",
+    "category": "Bags",
+    "subcategory": "Premium canvas cotton Bags",
+    "city": "National",
+    "local_image": "images/GW89-MP2.jpg"
+  },
+  {
     "item_number": "GW89-OMP",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/GW89-OMP.jpg",
     "category": "Bags",
@@ -6128,14 +6136,6 @@
     "local_image": "images/CT14-AU.jpg"
   },
   {
-    "item_number": "CT14-FL",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/CT14-FL.jpg",
-    "category": "Drink Accessories, Coffee Mugs and Shot Glasses",
-    "subcategory": "Coasters and Placements",
-    "city": "National",
-    "local_image": "images/CT14-FL.jpg"
-  },
-  {
     "item_number": "CT14-KA3",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/CT14-KA3.jpg",
     "category": "Drink Accessories, Coffee Mugs and Shot Glasses",
@@ -6208,14 +6208,6 @@
     "local_image": "images/L-CT06-RS.jpg"
   },
   {
-    "item_number": "L-CT07-MP",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/L-CT07-MP.jpg",
-    "category": "Drink Accessories, Coffee Mugs and Shot Glasses",
-    "subcategory": "Coasters and Placements",
-    "city": "National",
-    "local_image": "images/L-CT07-MP.jpg"
-  },
-  {
     "item_number": "L-MBD12-AU",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/L-MBD12-AU.jpg",
     "category": "Drink Accessories, Coffee Mugs and Shot Glasses",
@@ -6230,14 +6222,6 @@
     "subcategory": "Coasters and Placements",
     "city": "National",
     "local_image": "images/M-BD-AB5.jpg"
-  },
-  {
-    "item_number": "M-BD-AB6",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/M-BD-AB6.jpg",
-    "category": "Drink Accessories, Coffee Mugs and Shot Glasses",
-    "subcategory": "Coasters and Placements",
-    "city": "National",
-    "local_image": "images/M-BD-AB6.jpg"
   },
   {
     "item_number": "M-BD-AN",
@@ -6288,36 +6272,12 @@
     "local_image": "images/M-BD-AU5.jpg"
   },
   {
-    "item_number": "M-BD-CT",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/M-BD-CT.jpg",
-    "category": "Drink Accessories, Coffee Mugs and Shot Glasses",
-    "subcategory": "Coasters and Placements",
-    "city": "National",
-    "local_image": "images/M-BD-CT.jpg"
-  },
-  {
     "item_number": "M-BD-SY7",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/M-BD-SY7.jpg",
     "category": "Drink Accessories, Coffee Mugs and Shot Glasses",
     "subcategory": "Coasters and Placements",
     "city": "National",
     "local_image": "images/M-BD-SY7.jpg"
-  },
-  {
-    "item_number": "M-BD5-AN",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/M-BD5-AN.jpg",
-    "category": "Drink Accessories, Coffee Mugs and Shot Glasses",
-    "subcategory": "Coasters and Placements",
-    "city": "National",
-    "local_image": "images/M-BD5-AN.jpg"
-  },
-  {
-    "item_number": "M-CT02-AB10",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/M-CT02-AB10.jpg",
-    "category": "Drink Accessories, Coffee Mugs and Shot Glasses",
-    "subcategory": "Coasters and Placements",
-    "city": "National",
-    "local_image": "images/M-CT02-AB10.jpg"
   },
   {
     "item_number": "M-CT05-AB",
@@ -6366,22 +6326,6 @@
     "subcategory": "Coasters and Placements",
     "city": "National",
     "local_image": "images/M2-BD-CN.jpg"
-  },
-  {
-    "item_number": "SG-BD-AB",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/SG-BD-AB.jpg",
-    "category": "Drink Accessories, Coffee Mugs and Shot Glasses",
-    "subcategory": "Coasters and Placements",
-    "city": "National",
-    "local_image": "images/SG-BD-AB.jpg"
-  },
-  {
-    "item_number": "SG-BD-AB10",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/SG-BD-AB10.jpg",
-    "category": "Drink Accessories, Coffee Mugs and Shot Glasses",
-    "subcategory": "Coasters and Placements",
-    "city": "National",
-    "local_image": "images/SG-BD-AB10.jpg"
   },
   {
     "item_number": "SG-BD-AB3",
@@ -6502,22 +6446,6 @@
     "subcategory": "Coasters and Placements",
     "city": "Perth",
     "local_image": "images/L-CT07-PH.jpg"
-  },
-  {
-    "item_number": "M-CT05-PH",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/M-CT05-PH.jpg",
-    "category": "Drink Accessories, Coffee Mugs and Shot Glasses",
-    "subcategory": "Coasters and Placements",
-    "city": "Perth",
-    "local_image": "images/M-CT05-PH.jpg"
-  },
-  {
-    "item_number": "M-CT05-PH2",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/M-CT05-PH2.jpg",
-    "category": "Drink Accessories, Coffee Mugs and Shot Glasses",
-    "subcategory": "Coasters and Placements",
-    "city": "Perth",
-    "local_image": "images/M-CT05-PH2.jpg"
   },
   {
     "item_number": "ZH-BD-PH2",
@@ -13008,6 +12936,14 @@
     "local_image": "images/BG1904-AU3.jpg"
   },
   {
+    "item_number": "BG1904-AU4",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/BG1904-AU4.jpg",
+    "category": "Fridge Magnets",
+    "subcategory": "Polyresin Magnets",
+    "city": "National",
+    "local_image": "images/BG1904-AU4.jpg"
+  },
+  {
     "item_number": "BG1904-OMP2",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/BG1904-OMP2.jpg",
     "category": "Fridge Magnets",
@@ -13520,6 +13456,14 @@
     "local_image": "images/BG2502-SY1.jpg"
   },
   {
+    "item_number": "MGT142-CN",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/MGT142-CN.jpg",
+    "category": "Fridge Magnets",
+    "subcategory": "Wooden Magnets",
+    "city": "National",
+    "local_image": "images/MGT142-CN.jpg"
+  },
+  {
     "item_number": "MGT142-KA1",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/MGT142-KA1.jpg",
     "category": "Fridge Magnets",
@@ -13544,6 +13488,22 @@
     "local_image": "images/MGT142-KK2.jpg"
   },
   {
+    "item_number": "MGT142-KK3",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/MGT142-KK3.jpg",
+    "category": "Fridge Magnets",
+    "subcategory": "Wooden Magnets",
+    "city": "National",
+    "local_image": "images/MGT142-KK3.jpg"
+  },
+  {
+    "item_number": "MGT142-KK4",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/MGT142-KK4.jpg",
+    "category": "Fridge Magnets",
+    "subcategory": "Wooden Magnets",
+    "city": "National",
+    "local_image": "images/MGT142-KK4.jpg"
+  },
+  {
     "item_number": "MGT142-KO1",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/MGT142-KO1.jpg",
     "category": "Fridge Magnets",
@@ -13558,6 +13518,54 @@
     "subcategory": "Wooden Magnets",
     "city": "National",
     "local_image": "images/MGT142-KO2.jpg"
+  },
+  {
+    "item_number": "MGT142-KO4",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/MGT142-KO4.jpg",
+    "category": "Fridge Magnets",
+    "subcategory": "Wooden Magnets",
+    "city": "National",
+    "local_image": "images/MGT142-KO4.jpg"
+  },
+  {
+    "item_number": "MGT142-Q1",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/MGT142-Q1.jpg",
+    "category": "Fridge Magnets",
+    "subcategory": "Wooden Magnets",
+    "city": "National",
+    "local_image": "images/MGT142-Q1.jpg"
+  },
+  {
+    "item_number": "MGT148-AU1",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/MGT148-AU1.jpg",
+    "category": "Fridge Magnets",
+    "subcategory": "Wooden Magnets",
+    "city": "National",
+    "local_image": "images/MGT148-AU1.jpg"
+  },
+  {
+    "item_number": "MGT148-AU2",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/MGT148-AU2.jpg",
+    "category": "Fridge Magnets",
+    "subcategory": "Wooden Magnets",
+    "city": "National",
+    "local_image": "images/MGT148-AU2.jpg"
+  },
+  {
+    "item_number": "MGT148-KO1",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/MGT148-KO1.jpg",
+    "category": "Fridge Magnets",
+    "subcategory": "Wooden Magnets",
+    "city": "National",
+    "local_image": "images/MGT148-KO1.jpg"
+  },
+  {
+    "item_number": "MGT148-Q1",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/MGT148-Q1.jpg",
+    "category": "Fridge Magnets",
+    "subcategory": "Wooden Magnets",
+    "city": "National",
+    "local_image": "images/MGT148-Q1.jpg"
   },
   {
     "item_number": "WDMGT01-KA1",
