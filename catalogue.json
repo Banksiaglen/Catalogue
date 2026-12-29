@@ -1968,6 +1968,14 @@
     "local_image": "images/HN-TB-WD.jpg"
   },
   {
+    "item_number": "HN-TB2-RS",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-TB2-RS.jpg",
+    "category": "Bags",
+    "subcategory": "Other bags",
+    "city": "National",
+    "local_image": "images/HN-TB2-RS.jpg"
+  },
+  {
     "item_number": "HN-TB2-SY",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-TB2-SY.jpg",
     "category": "Bags",
@@ -2488,8 +2496,24 @@
     "local_image": "images/HN-GW20-7.jpg"
   },
   {
-    "item_number": "HN-GW45-KA",
+    "item_number": "HN-GW28-kA",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW28-kA.jpg",
+    "category": "Bags",
+    "subcategory": "Premium canvas cotton Bags",
+    "city": "National",
+    "local_image": "images/HN-GW28-kA.jpg"
+  },
+  {
+    "item_number": "HN-GW28-Ka2",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW45-KA.jpg",
+    "category": "Bags",
+    "subcategory": "Premium canvas cotton Bags",
+    "city": "National",
+    "local_image": "images/HN-GW28-Ka2.jpg"
+  },
+  {
+    "item_number": "HN-GW45-KA",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW52-AU2(BLK).jpg",
     "category": "Bags",
     "subcategory": "Premium canvas cotton Bags",
     "city": "National",
@@ -2497,7 +2521,7 @@
   },
   {
     "item_number": "HN-GW52-AU2(BLK)",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW52-AU2(BLK).jpg",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW52-AU2(BLU).jpg",
     "category": "Bags",
     "subcategory": "Premium canvas cotton Bags",
     "city": "National",
@@ -2505,7 +2529,7 @@
   },
   {
     "item_number": "HN-GW52-AU2(BLU)",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW52-AU2(BLU).jpg",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW52-AU2(WH).jpg",
     "category": "Bags",
     "subcategory": "Premium canvas cotton Bags",
     "city": "National",
@@ -2513,7 +2537,7 @@
   },
   {
     "item_number": "HN-GW52-AU2(WH)",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW52-AU2(WH).jpg",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW52-BLK.jpg",
     "category": "Bags",
     "subcategory": "Premium canvas cotton Bags",
     "city": "National",
@@ -2521,7 +2545,7 @@
   },
   {
     "item_number": "HN-GW52-BLK",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW52-BLK.jpg",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW52-BLU.jpg",
     "category": "Bags",
     "subcategory": "Premium canvas cotton Bags",
     "city": "National",
@@ -2529,7 +2553,7 @@
   },
   {
     "item_number": "HN-GW52-BLU",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW52-BLU.jpg",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW52-WH.jpg",
     "category": "Bags",
     "subcategory": "Premium canvas cotton Bags",
     "city": "National",
@@ -2537,7 +2561,7 @@
   },
   {
     "item_number": "HN-GW52-WH",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW52-WH.jpg",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW53-AU.jpg",
     "category": "Bags",
     "subcategory": "Premium canvas cotton Bags",
     "city": "National",
@@ -2545,7 +2569,7 @@
   },
   {
     "item_number": "HN-GW53-AU",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW53-AU.jpg",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW56-AU(BLK).jpg",
     "category": "Bags",
     "subcategory": "Premium canvas cotton Bags",
     "city": "National",
@@ -2553,7 +2577,7 @@
   },
   {
     "item_number": "HN-GW56-AU(BLK)",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW56-AU(BLK).jpg",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW56-AU(WH).jpg",
     "category": "Bags",
     "subcategory": "Premium canvas cotton Bags",
     "city": "National",
@@ -2561,7 +2585,7 @@
   },
   {
     "item_number": "HN-GW56-AU(WH)",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW56-AU(WH).jpg",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW57-AU(BLK).jpg",
     "category": "Bags",
     "subcategory": "Premium canvas cotton Bags",
     "city": "National",
@@ -2569,7 +2593,7 @@
   },
   {
     "item_number": "HN-GW57-AU(BLK)",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW57-AU(BLK).jpg",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW57-AU(BLU).jpg",
     "category": "Bags",
     "subcategory": "Premium canvas cotton Bags",
     "city": "National",
@@ -2577,19 +2601,11 @@
   },
   {
     "item_number": "HN-GW57-AU(BLU)",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW57-AU(BLU).jpg",
-    "category": "Bags",
-    "subcategory": "Premium canvas cotton Bags",
-    "city": "National",
-    "local_image": "images/HN-GW57-AU_BLU_.jpg"
-  },
-  {
-    "item_number": "HN-GW57-AU(WH)",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW57-AU(WH).jpg",
     "category": "Bags",
     "subcategory": "Premium canvas cotton Bags",
     "city": "National",
-    "local_image": "images/HN-GW57-AU_WH_.jpg"
+    "local_image": "images/HN-GW57-AU_BLU_.jpg"
   },
   {
     "item_number": "GW89-PH1",
@@ -3320,8 +3336,16 @@
     "local_image": "images/GW111S-SY3.jpg"
   },
   {
-    "item_number": "HN-GW-64(SY)",
+    "item_number": "HN-CGW-64(SY)",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW-64(SY).jpg",
+    "category": "Bags",
+    "subcategory": "Shopping Bags",
+    "city": "Sydney",
+    "local_image": "images/HN-CGW-64_SY_.jpg"
+  },
+  {
+    "item_number": "HN-GW-64(SY)",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW101-SY(BLK).jpg",
     "category": "Bags",
     "subcategory": "Shopping Bags",
     "city": "Sydney",
@@ -3329,7 +3353,7 @@
   },
   {
     "item_number": "HN-GW101-SY(BLK)",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW101-SY(BLK).jpg",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW2-47.jpg",
     "category": "Bags",
     "subcategory": "Shopping Bags",
     "city": "Sydney",
@@ -3337,7 +3361,7 @@
   },
   {
     "item_number": "HN-GW2-47",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW2-47.jpg",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW2-55(SY).jpg",
     "category": "Bags",
     "subcategory": "Shopping Bags",
     "city": "Sydney",
@@ -3345,7 +3369,7 @@
   },
   {
     "item_number": "HN-GW2-55(SY)",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW2-55(SY).jpg",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW3-47.jpg",
     "category": "Bags",
     "subcategory": "Shopping Bags",
     "city": "Sydney",
@@ -3353,7 +3377,7 @@
   },
   {
     "item_number": "HN-GW3-47",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW3-47.jpg",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW3-55(SY).jpg",
     "category": "Bags",
     "subcategory": "Shopping Bags",
     "city": "Sydney",
@@ -3361,19 +3385,19 @@
   },
   {
     "item_number": "HN-GW3-55(SY)",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW3-55(SY).jpg",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW4-SY5.jpg",
     "category": "Bags",
     "subcategory": "Shopping Bags",
     "city": "Sydney",
     "local_image": "images/HN-GW3-55_SY_.jpg"
   },
   {
-    "item_number": "HN-GW5-SY2",
+    "item_number": "HN-GW4-SY5",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW5-SY2.jpg",
     "category": "Bags",
     "subcategory": "Shopping Bags",
     "city": "Sydney",
-    "local_image": "images/HN-GW5-SY2.jpg"
+    "local_image": "images/HN-GW4-SY5.jpg"
   },
   {
     "item_number": "C12-AU3",
