@@ -1880,6 +1880,14 @@
     "local_image": "images/HN-GW35-FL.jpg"
   },
   {
+    "item_number": "HN-GW35BG-AUS",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW35BG-AUS.jpg",
+    "category": "Bags",
+    "subcategory": "Other bags",
+    "city": "National",
+    "local_image": "images/HN-GW35BG-AUS.jpg"
+  },
+  {
     "item_number": "HN-GW61-BLU",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW61-BLU.jpg",
     "category": "Bags",
@@ -3264,6 +3272,14 @@
     "local_image": "images/HN-GW4-AB.jpg"
   },
   {
+    "item_number": "HN-GW4-AB2",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW4-AB2.jpg",
+    "category": "Bags",
+    "subcategory": "Shopping Bags",
+    "city": "National",
+    "local_image": "images/HN-GW4-AB2.jpg"
+  },
+  {
     "item_number": "HN-GW4-AB3",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW4-AB3.jpg",
     "category": "Bags",
@@ -3336,16 +3352,8 @@
     "local_image": "images/GW111S-SY3.jpg"
   },
   {
-    "item_number": "HN-CGW-64(SY)",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW-64(SY).jpg",
-    "category": "Bags",
-    "subcategory": "Shopping Bags",
-    "city": "Sydney",
-    "local_image": "images/HN-CGW-64_SY_.jpg"
-  },
-  {
     "item_number": "HN-GW-64(SY)",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW101-SY(BLK).jpg",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW-64(SY).jpg",
     "category": "Bags",
     "subcategory": "Shopping Bags",
     "city": "Sydney",
@@ -3353,7 +3361,7 @@
   },
   {
     "item_number": "HN-GW101-SY(BLK)",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW2-47.jpg",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW101-SY(BLK).jpg",
     "category": "Bags",
     "subcategory": "Shopping Bags",
     "city": "Sydney",
@@ -3361,7 +3369,7 @@
   },
   {
     "item_number": "HN-GW2-47",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW2-55(SY).jpg",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW2-47.jpg",
     "category": "Bags",
     "subcategory": "Shopping Bags",
     "city": "Sydney",
@@ -3369,7 +3377,7 @@
   },
   {
     "item_number": "HN-GW2-55(SY)",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW3-47.jpg",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW2-55(SY).jpg",
     "category": "Bags",
     "subcategory": "Shopping Bags",
     "city": "Sydney",
@@ -3377,7 +3385,7 @@
   },
   {
     "item_number": "HN-GW3-47",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW3-55(SY).jpg",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW3-47.jpg",
     "category": "Bags",
     "subcategory": "Shopping Bags",
     "city": "Sydney",
@@ -3385,7 +3393,7 @@
   },
   {
     "item_number": "HN-GW3-55(SY)",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW4-SY5.jpg",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW3-55(SY).jpg",
     "category": "Bags",
     "subcategory": "Shopping Bags",
     "city": "Sydney",
@@ -3393,11 +3401,19 @@
   },
   {
     "item_number": "HN-GW4-SY5",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW5-SY2.jpg",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW4-SY5.jpg",
     "category": "Bags",
     "subcategory": "Shopping Bags",
     "city": "Sydney",
     "local_image": "images/HN-GW4-SY5.jpg"
+  },
+  {
+    "item_number": "HN-GW5-SY2",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/HN-GW5-SY2.jpg",
+    "category": "Bags",
+    "subcategory": "Shopping Bags",
+    "city": "Sydney",
+    "local_image": "images/HN-GW5-SY2.jpg"
   },
   {
     "item_number": "C12-AU3",
@@ -16360,14 +16376,6 @@
     "local_image": "images/YC-0102KO.jpg"
   },
   {
-    "item_number": "YC-0102Q",
-    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/YC-0102Q.jpg",
-    "category": "Soft Toys",
-    "subcategory": "Soft Toy Keyings and Magnets",
-    "city": "National",
-    "local_image": "images/YC-0102Q.jpg"
-  },
-  {
     "item_number": "YC-0103",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/YC-0103.jpg",
     "category": "Soft Toys",
@@ -24120,6 +24128,14 @@
     "local_image": "images/AC-MW49-10.jpg"
   },
   {
+    "item_number": "AC-P3066BBM",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/AC-P3066BBM.jpg",
+    "category": "Wallets and Leather Products",
+    "subcategory": "Lady's Wallets",
+    "city": "National",
+    "local_image": "images/AC-P3066BBM.jpg"
+  },
+  {
     "item_number": "LW47-BLU",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/LW47-BLU.jpg",
     "category": "Wallets and Leather Products",
@@ -24600,6 +24616,14 @@
     "local_image": "images/MW120-BLK.jpg"
   },
   {
+    "item_number": "MW120-BRN",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/MW120-BRN.jpg",
+    "category": "Wallets and Leather Products",
+    "subcategory": "Men's Wallets",
+    "city": "National",
+    "local_image": "images/MW120-BRN.jpg"
+  },
+  {
     "item_number": "MW121-BLK",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/MW121-BLK.jpg",
     "category": "Wallets and Leather Products",
@@ -25008,6 +25032,14 @@
     "local_image": "images/AC-MW49-26PK.jpg"
   },
   {
+    "item_number": "AC-MW49-29GREY",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/AC-MW49-29GREY.jpg",
+    "category": "Wallets and Leather Products",
+    "subcategory": "Other Leather Bags",
+    "city": "National",
+    "local_image": "images/AC-MW49-29GREY.jpg"
+  },
+  {
     "item_number": "AC-MW49-37C",
     "image_url": "https://www.banksiaglen.com/productimages/thumbnails/AC-MW49-37C.jpg",
     "category": "Wallets and Leather Products",
@@ -25046,6 +25078,14 @@
     "subcategory": "Other Leather Bags",
     "city": "National",
     "local_image": "images/AC-MW49-41RED.jpg"
+  },
+  {
+    "item_number": "AC-MW85-07",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/AC-MW85-07.jpg",
+    "category": "Wallets and Leather Products",
+    "subcategory": "Other Leather Bags",
+    "city": "National",
+    "local_image": "images/AC-MW85-07.jpg"
   },
   {
     "item_number": "GW107-BLK",
@@ -25598,6 +25638,14 @@
     "subcategory": "Water Globes and Others",
     "city": "Cairns",
     "local_image": "images/ZH-WB6-CN7.jpg"
+  },
+  {
+    "item_number": "ZH-WB4-ME3",
+    "image_url": "https://www.banksiaglen.com/productimages/thumbnails/ZH-WB4-ME3.jpg",
+    "category": "Water Globes and Polyresin Ornaments",
+    "subcategory": "Water Globes and Others",
+    "city": "Melbourne",
+    "local_image": "images/ZH-WB4-ME3.jpg"
   },
   {
     "item_number": "ZH-WB4-MEL",
